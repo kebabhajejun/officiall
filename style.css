@@ -1,0 +1,65 @@
+/* Animasi float yang lebih halus */
+.float {
+    animation: float 3s ease-in-out infinite;
+}
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/* Animasi Hover CTA */
+.cta {
+    transition: all 0.3s;
+    animation: pulse-strong 2s infinite;
+}
+.cta:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1); /* Efek terang saat hover */
+}
+
+/* Active Link pada Nav Desktop */
+.nav-link.active {
+    color: #ff5722; /* Primary color */
+    font-weight: 700;
+    border-bottom: 3px solid #ff5722;
+    padding-bottom: 5px;
+}
+
+/* Active Link pada Nav Mobile */
+.mobile-nav-link.active {
+    background-color: #ff5722;
+    color: white;
+    font-weight: 700;
+    border-radius: 0.5rem;
+}
+
+/* Custom Dot for Testimonial */
+.dot.active {
+    background-color: #ff5722 !important; /* Primary color */
+}
+
+/* Tambahan: Offset scroll untuk fixed navbar */
+html {
+    scroll-padding-top: 80px; /* Sesuaikan dengan tinggi navbar (sekitar 72px) */
+}
+
+/* Penyesuaian lebar kartu untuk Mobile: Hanya 1 kartu per slide */
+.mobile-card-width {
+    /* min-width-[100%] untuk memastikan setiap kartu mengambil 100% lebar container */
+    min-width: 100%;
+}
+
+/* Penyesuaian lebar kartu untuk Desktop: 3 kartu per slide */
+@media (min-width: 768px) {
+    .mobile-card-width {
+        /* min-w-[33.33%] untuk desktop, agar 3 kartu terlihat */
+        min-width: 33.33%;
+    }
+}
